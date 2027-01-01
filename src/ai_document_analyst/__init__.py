@@ -1,0 +1,1 @@
+"""AI Document Analyst application package."""

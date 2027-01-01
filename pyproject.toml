@@ -1,0 +1,24 @@
+[project]
+name = "ai-document-analyst"
+version = "0.1.0"
+description = "A modular application for PDF ingestion, document analysis, and AI-powered information extraction."
+readme = "README.md"
+authors = [
+    { name = "Shakir Ahmed", email = "ahmedshakir0005@gmail.com" }
+]
+requires-python = ">=3.13,<3.14"
+dependencies = []
+
+[project.scripts]
+ai-document-analyst = "ai_document_analyst.main:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.8",
+]
